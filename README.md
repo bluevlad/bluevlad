@@ -1,8 +1,8 @@
 ## AI-Driven Self-Evolving Operations Framework
 
-> A heterogeneous service fleet that **inspects itself · repairs itself · learns from itself** — built on three pillars. **Self-Evolving Operations**: autonomous agents close the observe → inspect → repair → learn loop, and every fix becomes training data for the next cycle. **Domain AI Verticals**: one ingestion → RAG → digest engine, abstracted into domain packs, spawns new AI products per domain without touching the core — and is now growing from retrieval-only answers into **tool-calling agents** with validated outputs. **Local-First AI Economics**: local models run first, cloud models handle complexity, and every LLM call is measured and evaluated — so model choices are data, not habit.
+> A heterogeneous service fleet that **inspects itself · repairs itself · learns from itself**. Four AI verticals share one engine — multi-source ingestion → normalization → dedup → RAG index → LLM digest → delivery — and every vertical is read through the same **four lenses, top-down**: what a person gets (**User Journey**), how data becomes knowledge (**Data Flywheel**), what runs and who watches it (**Pipeline Ops**), and who verifies the output and feeds it back (**Expert Loop**). Local models run first, cloud models handle complexity, and every LLM call is measured — so model choices are data, not habit.
 
-<sub>Closed-loop autonomy · one engine, N domains · tool-calling over RAG · local-first LLM strategy · multi-corpus RAG · measured AI (LLMOps SSoT)</sub>
+<sub>Four lenses · one engine, N domains · tool-calling over RAG · local-first LLM strategy · closed-loop autonomy · measured AI (LLMOps SSoT)</sub>
 
 **AI/ML**&ensp;
 ![Claude API](https://img.shields.io/badge/Claude_API-191919?style=flat&logo=anthropic&logoColor=white)
@@ -43,33 +43,95 @@
 
 ---
 
-### The Three Pillars
+### Four Lenses × Four Verticals — top-down
 
-> 🎯 Services may pause; **capabilities compound**. Each pillar is a set of reusable capabilities, not a fixed service list — when a service retires, its engine is recombined into the next one.
+> 🎯 Read **down** a column for one service's full stack; read **across** a row to compare how the four verticals solve the same layer. A request enters at the top, evidence accumulates downward, and human verification at the bottom loops back into the flywheel. Each row header links to the same lens rendered as a **live animated demo** on the medical vertical.
 
 <table align="center">
 <tr>
-<th align="center">① Self-Evolving Operations</th>
-<th align="center">② Domain AI Verticals</th>
-<th align="center">③ Local-First AI Economics</th>
+<th align="left">Lens</th>
+<th align="center">🧬 AllergyInsight<br/><sub>Medical · Vertical #1</sub></th>
+<th align="center">🎯 SkillRadar<br/><sub>AI Learning · Vertical #2</sub></th>
+<th align="center">📰 NewsletterPlatform<br/><sub>Delivery · Shared core</sub></th>
+<th align="center">🗂️ DocPipeline<br/><sub>Document Intelligence · Vertical #3</sub></th>
 </tr>
+
 <tr>
-<td valign="top">The fleet observes, inspects, and repairs itself. Every fix — agent-made or developer-made — ships with a structured root-cause footer that lands in a single prevention dataset. Each cycle trains the next.</td>
-<td valign="top">One pipeline — multi-source ingestion → normalization → dedup → RAG index → LLM digest → delivery — abstracted into domain packs. Medical proved it; AI-learning curation and document intelligence run on the same engine. The medical vertical has since moved from free-generation RAG to a <b>tool-calling agent with a response validator</b>.</td>
-<td valign="top">Local models (Gemma 4 on MLX, qwen2.5-coder on Ollama) run first; Claude handles complex multi-layer work; Gemini covers free-tier RAG and native function calling. LLMOps meters every call and <b>gates every model swap with an eval run</b>, so model choices are data, not habit.</td>
+<td valign="top"><a href="https://allergyinsight.unmong.com/insight?view=user">🧍 <b>User Journey</b></a><br/><sub>what a person gets</sub></td>
+<td align="center">🧍 <b>Question → cited answer</b><br/><sub>emergency-signal check ➜ evidence search ➜ tool-calling agent<br/>anonymous portal · PWA · in-store kiosk<br/>consent-scoped shareable profile</sub></td>
+<td align="center">📚 <b>Daily lesson → AI tutor</b><br/><sub>today's curriculum ➜ quiz &amp; practice ➜ streaming tutor chat<br/>offline cohort sessions with QR check-in<br/>web + email digest</sub></td>
+<td align="center">✉️ <b>Subscribe → morning briefing</b><br/><sub>abuse-guarded subscription form<br/>daily / weekly / monthly issues per tenant<br/>staggered morning send slots</sub></td>
+<td align="center">📄 <b>Upload → LLM overview</b><br/><sub>Google-OAuth sign-in ➜ document batch ➜ analysis request<br/>queued worker ➜ overview + pipeline flow-diagram UI<br/>PDF · scanned images · HWP / HWPX</sub></td>
 </tr>
+<tr><th colspan="5" align="center">⬇ &nbsp; the surface is only the top of the stack — every answer is backed by a corpus that keeps growing &nbsp; ⬇</th></tr>
+
 <tr>
-<td align="center"><sub>📡 InfraWatcher · 🔍 QA-Agent · 🤖 Auto-Tobe-Agent · 📊 QA Dashboard</sub></td>
-<td align="center"><sub>🧬 AllergyInsight · 🎯 SkillRadar · 🗂️ DocPipeline · 📰 NewsletterPlatform · DomainPack YAML</sub></td>
-<td align="center"><sub>💻 Ollama + MLX · 🧠 Claude API · 🔍 Gemini · 📈 LLMOps</sub></td>
+<td valign="top"><a href="https://allergyinsight.unmong.com/insight?view=eco">🌱 <b>Data Flywheel</b></a><br/><sub>how data becomes knowledge</sub></td>
+<td align="center">🔬 <b>Papers + real questions</b><br/><sub>academic APIs ➜ parallel merge ➜ dedup ➜ allergen tagging<br/>canonical store + ChromaDB paper index<br/>community Q&amp;A inflow ➜ gap tally ➜ targeted enrichment</sub></td>
+<td align="center">🎓 <b>Courses · seminars · policy</b><br/><sub>admin-managed source configs ➜ SSRF-guarded fetch<br/>natural-key corrective upsert ➜ pgvector corpus<br/>daily issue editorial ➜ newsletter supply API</sub></td>
+<td align="center">🔗 <b>Upstream APIs, one cache</b><br/><sub>consumes AllergyInsight · SkillRadar · StandUp APIs<br/>single collection cache shared by every slot<br/>cross-day + SQL-layer article dedup</sub></td>
+<td align="center">🧩 <b>Parse → chunk → embed</b><br/><sub>local · NAS · web · PubMed sources<br/>Korean office-format chain + dual-engine OCR<br/>local embedding on Apple MPS ➜ pgvector</sub></td>
 </tr>
+<tr><th colspan="5" align="center">⬇ &nbsp; nothing in the flywheel turns by hand — schedulers, workers and watchers run it &nbsp; ⬇</th></tr>
+
+<tr>
+<td valign="top"><a href="https://allergyinsight.unmong.com/insight?view=ops">🛰️ <b>Pipeline Ops</b></a><br/><sub>what runs, when, who watches</sub></td>
+<td align="center">🌙 <b>Nightly jobs + control board</b><br/><sub>paper search · clinical implication · translation · RAG enrich · Q&amp;A flywheel<br/>admin console polls job health, replays last night<br/>node-level history + manual trigger</sub></td>
+<td align="center">⏰ <b>Pre-dawn curriculum batch</b><br/><sub>theme ➜ resource pick ➜ local Gemma 4 generation ➜ validation ➜ fallback<br/>collect / enrich / retention schedulers with watermarks<br/>JSON stdout ➜ LogAnalyzer ➜ agent auto-fix</sub></td>
+<td align="center">🛡️ <b>Collect → guard → send</b><br/><sub>early-morning collection ➜ slot sends<br/>stale-cache send guard · per-slot statistics<br/>abuse telemetry · proxy-aware rate limits</sub></td>
+<td align="center">⚙️ <b>Queued worker + S2S API</b><br/><sub>per-stage instrumentation on every parse<br/>server-to-server parse / analyze API consumed by the fleet<br/>gateway upload limits synced to app spec</sub></td>
+</tr>
+<tr><th colspan="5" align="center">⬇ &nbsp; automation is trusted only because a human or an eval gate checks it &nbsp; ⬇</th></tr>
+
+<tr>
+<td valign="top"><a href="https://allergyinsight.unmong.com/insight?view=expert">🩺 <b>Expert Loop</b></a><br/><sub>who verifies, how it feeds back</sub></td>
+<td align="center">🩺 <b>Reviewer desk → golden set</b><br/><sub>three-pane answer desk with evidence beside the draft<br/>approve / hold / retract with review audit<br/>golden answers + preference pairs ➜ SFT / DPO</sub></td>
+<td align="center">⚖️ <b>Judge harness + regression</b><br/><sub>local LLM-as-judge on digest summaries<br/>consult golden-set regression: citations · banned phrases · abstain<br/>editorial console · completion reports</sub></td>
+<td align="center">🚦 <b>Operator gate</b><br/><sub>admin-only alert mode when the cache is stale<br/>tenant onboarding is an operator decision<br/>incident-driven hardening, not speculation</sub></td>
+<td align="center">🔍 <b>Admin review + cross-check</b><br/><sub>admin history and aggregate views<br/>overview quality evaluation<br/>two OCR engines cross-checked on scanned input</sub></td>
+</tr>
+<tr><td colspan="5" align="center">↺ &nbsp;<b>feeds back into the Data Flywheel</b> — approved answers become training data, unanswerable questions become new collection triggers, eval gates decide which model serves next</td></tr>
 </table>
+
+> 📐 **Live view of the same four lenses** → [allergyinsight.unmong.com/insight](https://allergyinsight.unmong.com/insight) — an animated, API-free demo of the medical vertical (user · eco · ops · expert tabs). **Cross-service links**: SkillRadar supplies the AI-briefing tenant of NewsletterPlatform through a keyed supply API; AllergyInsight feeds the medical tenant; DocPipeline's server-to-server parse API is consumed by other fleet services.
 
 ---
 
-### Pillar ① — The Operations Loop
+### 🧍 Lens 1 — User Journey
 
-> 🎯 **Operator's view** — every box runs on its own schedule. The operator sets thresholds and approves merges; **the loop closes itself**.
+*What a person gets, and what the surface refuses to do.*
+
+Every vertical exposes an anonymous or lightly-authenticated surface, and every surface is deliberately bounded. AllergyInsight replaced free-generation RAG with a **tool-calling agent**: a `ToolRegistry` exposes OpenAI/Ollama-compatible tool schemas (symptom lookup · drug-class mapping · ingredient detail · cross-check · route-burden calculation · evidence fetch · guideline snippet); the system prompt injects citation-required, no-prescription, uncertainty-hedging and disclaimer disciplines; a **response validator** enforces citations and banned phrases with bounded regeneration. A **PWA** runs on a device auth plane separated from user JWT (one-time pairing code → hashed device token → short-lived opaque session with instant revocation), its matching path is a rule engine with no real-time LLM, and shareable profiles are consent-gated, rotatable, revocable tokens (revoked → 404).
+
+SkillRadar's learner surface is a **blended-learning loop**: a daily lesson with quiz and practice, a streaming AI tutor with track-specific tone and per-session concurrency limits, and offline cohort sessions with QR attendance and a facilitator board. NewsletterPlatform's surface is the inbox — subscription hardened with Turnstile, rate limits, honeypot and bot-pattern detection. DocPipeline's surface is an analysis request: upload, queue, overview, and a flow diagram that shows the document moving through the pipeline.
+
+> 🎯 **Shared principle** → the surface never calls the model directly. Emergency keywords, rule engines, validators and device sessions sit in front of every LLM.
+
+---
+
+### 🌱 Lens 2 — Data Flywheel
+
+*How data becomes knowledge — and how usage grows the corpus.*
+
+One ingestion engine, abstracted into **DomainPack YAML + Source Connector Registry + pack linter**, runs all four columns; a new domain attaches through configuration and prompts with zero core changes. The medical corpus merges parallel academic searches, deduplicates in three stages, tags allergens, and refreshes its ChromaDB paper index nightly; community Q&A ingestion (search-API scoped to question text + timestamp) feeds classification, seasonality trends and RAG-grounded drafts, and **unanswerable questions become new collection triggers**. SkillRadar's corpus lives on the shared framework with natural-key corrective upsert (app + DB constraint), watermark-based incremental collection and weekly retention. DocPipeline parses Korean office formats through a conversion chain, runs dual-engine OCR on scans, embeds locally on Apple MPS, and stores in pgvector (ChromaDB in dev).
+
+NewsletterPlatform is the flywheel's outlet: it never scrapes on its own. Each tenant consumes an upstream service API — the AI-briefing tenant pivoted its entire collection domain (Java/React ecosystem → AI/LLM ecosystem) through **configuration alone**, and later moved to consuming SkillRadar's keyed supply API with cross-day dedup.
+
+> 🎯 **Shared principle** → services may pause; **capabilities compound**. SkillRadar was built by recombining StandUp's ingestion + local-LLM digest cascade with HopenVision's web/auth architecture. Proven patterns are extracted into shared libraries and re-applied fleet-wide:
+
+| Library | Extracted from | Provides |
+|---------|----------------|----------|
+| `shared/ingestion` | AllergyInsight's cursor-delta drug ingest | incremental cursors · exponential backoff · near-dup detection · upsert / retention / run history |
+| `shared/security` | SkillRadar hardening | SSRF defense — public-URL assertion + redirect re-validation guards for requests/httpx |
+| `shared/llm_eval` | vertical digest pipelines | deterministic output checks + injectable LLM-as-judge harness (stdlib-only) — the kernel behind the LLMOps Eval Profile |
+
+---
+
+### 🛰️ Lens 3 — Pipeline Ops
+
+*What runs, when, and who watches — the fleet-wide operations loop behind every column.*
+
+Inside each vertical the pipeline is scheduled, instrumented and observable: AllergyInsight's admin console polls job health, replays last night's scheduler log on a virtual clock, and lets an operator open any node's history or trigger it by hand; SkillRadar's pre-dawn curriculum batch validates every generated lesson and falls back with an alert; NewsletterPlatform refuses to send from a stale cache; DocPipeline instruments every parse stage. Around the verticals runs one **operations loop** shared by the whole fleet:
 
 <table align="center">
 <tr><th colspan="3" align="center">Observe → Inspect → Repair</th></tr>
@@ -87,124 +149,33 @@
 <tr><td colspan="3" align="center">↺ &nbsp;<b>feeds back into Operate</b> — every merged PR and every recorded fix refines the next cycle</td></tr>
 </table>
 
-#### 🔍 QA-Agent — *Inspects every service nightly*
+Each vertical emits structured JSON logs to **LogAnalyzer**, which is the error-pattern source for the loop; **QA-Agent** inspects the active fleet nightly with Playwright and files Git-verified, origin-tagged Issues; **Auto-Tobe-Agent** fixes them with two engines — Claude Code CLI for complex multi-layer work, an Ollama ReAct loop (qwen2.5-coder) for routine fixes at zero cost, auto-fallback to Claude on failure — and opens a PR whose fix-compliance footer lands in the **QA Dashboard**'s single prevention dataset alongside developer fixes. **InfraWatcher** auto-recovers containers on health-check failure before an operator is needed. AllergyInsight also **documents itself**: a self-hosted runner snapshots ingestion and RAG state into a daily status report and a weekly MkDocs wiki, computed by the same helpers the dashboard uses.
 
-A remote QA machine runs Playwright E2E/API across the active fleet at the late-night slot. Findings are **Git-verified, origin-tagged** (regression / new-feature / external-tech adoption) and committed to GitHub Issues with the `qa-agent` label. RAG quality is evaluated on chatbot endpoints; verified fixes are auto-closed.
-
-> 🎯 **Operator sees** → labeled Issues with reproduction trace. **Decides** → which to fix this cycle.
-
-#### 🤖 Auto-Tobe-Agent — *Fixes and enhances autonomously*
-
-**Dual-engine** — Claude Code CLI for complex multi-layer fixes; an Ollama ReAct loop (qwen2.5-coder) for routine fixes at zero cost, with auto-fallback to Claude on local-engine failure. Output is a PR with a fix-compliance footer (Discovery-Method · Root-Cause · Recurrence · Prevention) — the same footer feeds the QA Dashboard's prevention dataset, so **every fix becomes training data for the next cycle**.
-
-> 🎯 **Operator sees** → PR with rationale + risk note. **Decides** → merge.
-
-#### 📡 InfraWatcher — *Single pane for the whole fleet*
-
-Real-time Docker telemetry over WebSocket — CPU / memory / health-check / restart counts across the multi-subdomain fleet. **Auto-recovery on health-check failure**, time-series analytics for rolling-deploy regression detection, and a container-action surface (start / stop / restart / logs) gated by Google-OAuth admin.
-
-> 🎯 **Operator sees** → live state of every container, anywhere. **Decides** → manual intervention only when auto-recovery exhausts retries.
-
-#### 📊 QA Dashboard — *The loop's memory*
-
-Aggregates fix results from **two sources into one schema**: the QA/Auto-Tobe agent pipeline posts directly; developer `fix:` commits are parsed by GitHub Actions from their structured footers. Both land in a single table (`fix_source='agent' | 'developer'`) — the single source of truth for the prevention-model dataset.
-
-> 🎯 **Operator sees** → recurrence patterns and root-cause distribution. **Decides** → which prevention rule to promote into standards.
-
-#### 📝 Self-Documenting Operations — *the fleet writes its own history*
-
-AllergyInsight's ingestion and RAG state is snapshotted automatically on a two-track schedule, driven by a GitHub Actions **self-hosted runner** on the operations host: a detailed daily status report (read-only container exec → private repo commit) and a whitelist-filtered weekly academic summary rendered to a **MkDocs** wiki behind the service gateway. Numbers come from the same helpers the dashboard uses — the report and the UI can never disagree.
-
-> 🎯 **Operator sees** → drift and anomalies in collection/RAG health, without asking. **Decides** → nothing, unless the trendline demands it.
-
-#### 📈 LLMOps — *Metering and evaluating the AI itself*
-
-Every local-LLM consumer in the fleet emits a per-run report through a fire-and-forget SDK (Python + TypeScript, stdlib-only, short timeout, no retry) into a single PostgreSQL store, plus model-inventory pollers for Ollama and MLX. A **batch-run reporting standard** fixes the metric key vocabulary (crawl/ingest, corpus growth, golden-set growth, review outcomes) so trends aggregate across consumers, push-only — LLMOps never queries a producer's store. On top sits an **Eval Profile**: deterministic checks (accuracy · macro-F1 · set-F1 · schema conformance), an injectable LLM-as-judge rubric, and ops metrics (latency · tokens · cost · win-rate), with pass/fail `gates:` declared in a prompt-set YAML. The same harness is offered to external systems as a managed, masked-data evaluation track. **Design constraint**: LLMOps downtime never propagates to producers.
-
-> 🎯 **Operator sees** → service ↔ model usage matrix + gate results per candidate model. **Decides** → which model serves which workload.
-
-#### 🧱 Shared Capability Libraries — *where compounding becomes code*
-
-Proven patterns are extracted from services into shared libraries, then re-applied fleet-wide:
-
-| Library | Extracted from | Provides |
-|---------|----------------|----------|
-| `shared/ingestion` | AllergyInsight's cursor-delta drug ingest | incremental cursors · exponential backoff · near-dup detection · upsert / retention / run history |
-| `shared/security` | SkillRadar hardening | SSRF defense — public-URL assertion + redirect re-validation guards for requests/httpx |
-| `shared/llm_eval` | vertical digest pipelines | deterministic output checks + injectable LLM-as-judge harness (stdlib-only) — the kernel behind the LLMOps Eval Profile |
-
-Fleet-wide supply-chain posture: weekly Dependabot across pip / npm / docker / actions + PyPA `pip-audit` on every service.
+> 🎯 **Operator sees** → labeled Issues, PRs with rationale, live container state, recurrence patterns. **Decides** → thresholds and merges; the loop closes itself.
 
 ---
 
-### Pillar ② — Vertical Engine: One Engine, N Domains
+### 🩺 Lens 4 — Expert Loop
 
-> 🎯 The same collection-to-delivery pipeline is **abstracted into domain packs** (DomainPack YAML + Source Connector Registry + pack linter) — a new domain attaches via configuration and prompts, with zero core changes.
+*Who verifies the output, and how verification flows back to the top.*
 
-| | 🧬 **AllergyInsight** — Medical <sub>(Vertical #1)</sub> | 🎯 **SkillRadar** — AI Learning <sub>(Vertical #2)</sub> | 🗂️ **DocPipeline** — Document Intelligence <sub>(Vertical #3)</sub> |
-|---|---|---|---|
-| **Sources** | PubMed · Semantic Scholar · Europe PMC · open-license drug registries (openFDA · MFDS · DailyMed · DSLD · RxNorm) · community Q&A corpus · news feeds | K-MOOC · KDT bootcamps · seminars & conferences · AI-policy news | user-uploaded document batches — PDF · scanned images · HWP / HWPX (Korean office format) |
-| **Knowledge store** | canonical store + ChromaDB paper index with nightly refresh, three-stage dedup; SAVEPOINT-isolated incremental drug ingest on the shared framework | pgvector corpus on the shared ingestion framework — natural-key corrective upsert (app + DB constraint), watermark-based incremental collection, weekly retention | dedicated PostgreSQL + pgvector (ChromaDB in dev) · pluggable embedding (local `bge-m3`-family on Apple MPS or OpenAI) · SQLAlchemy + Alembic |
-| **Surfaces** | anonymous public portal (MAST · symptoms · RAG chatbot · drug groups · clinical images) · daily clinical briefing with staleness-aware spotlight rotation · **tool-calling drug-agent API** · **device-paired PWA surface** · **consent-scoped shareable profile tokens** | personalized daily digest (web + email) for job seekers and senior professionals reskilling into AI · admin SPA on a gateway sub-path | Google-OAuth analysis requests → queued worker → LLM overview · pipeline flow-diagram UI · admin history/aggregate views · S2S parse API consumed by other fleet services |
-| **LLM strategy** | Gemini 2.5 Flash primary (native function calling) · local Gemma 4 12B on MLX as tool-use fallback · keyword fallback last | local-first summarize / classify digest cascade (Gemma 4 12B on MLX) | local Gemma 4 12B on MLX for overview generation · cloud switch kept as a config flag, not a dependency |
-| **Guardrails** | citation-required / banned-phrase response validator with forced regeneration · no free-generation fallback (refuse instead) · diagnosis-disallowed phrasing · emergency-keyword bypass · derived-data minimization + revocable opaque session tokens · rule-engine-only matching paths (no LLM) | SSRF-guarded fetchers (internal-network / metadata / loopback egress blocked) · fail-fast production secrets · source-weighted relevance scoring before any LLM call | dual-engine OCR (PaddleOCR + Tesseract) for scanned input · gateway upload limits synced to app spec · sensitive client material kept out of the public tree |
+Automation is trusted only because something checks it. In the medical vertical the check is a person: a **three-pane reviewer desk** shows the model draft, the evidence and the edit side by side; reviews are scoped by organization and audited; approved answers and preference pairs become a golden set for SFT / DPO, held answers surface the recurring failure classes (insufficient evidence · diagnostic phrasing · format and citation). In SkillRadar the check is a harness: a local LLM-as-judge scores digest summaries, and a consult regression replays golden-set questions with deterministic checks (citation validity · banned phrases · abstain behaviour) plus judged usefulness and groundedness. NewsletterPlatform's gate is the operator's alert mode; DocPipeline's is admin review plus two OCR engines cross-checked on scanned input.
 
-#### 🧬 From RAG to Tool-Calling — *the medical vertical's agent layer*
+Above all four columns sits **LLMOps**: every local-LLM consumer reports each run through a fire-and-forget SDK (Python + TypeScript, stdlib-only, short timeout, no retry, never blocking the producer); a batch-run reporting standard fixes the metric vocabulary so trends aggregate across consumers; and an **Eval Profile** — deterministic checks (accuracy · macro-F1 · set-F1 · schema conformance), an injectable judge rubric, ops metrics (latency · tokens · cost · win-rate), pass/fail `gates:` declared in YAML — **gates every model swap**. The resident local model is **Gemma 4 on MLX**, with qwen2.5-coder on Ollama for code and Gemini 2.5 Flash for free-tier RAG and native function calling; the pool has been swapped across generations (Qwen 2.5 → EXAONE 3.5 → Gemma 4) for documented reasons, and because every consumer speaks an OpenAI-compatible interface a swap is an environment-variable change. Operational lessons become standards: Gemma 4 is a *thinking* model, so short structured outputs must disable reasoning or the budget is consumed before any content is emitted.
 
-Free-generation RAG answers were replaced by a **tool-calling agent**: a `ToolRegistry` exposes OpenAI/Ollama-compatible tool schemas (symptom lookup · drug-class mapping · ingredient detail · cross-check · route-burden calculation · evidence fetch · guideline snippet) with name-based dispatch; the system prompt injects citation-required, no-prescription, uncertainty-hedging, auto-cross-check and disclaimer disciplines; a **response validator** enforces PMID citations and banned phrases with bounded regeneration; every tool-call sequence and validation outcome is audit-logged. The LLM adapter is a single OpenAI-compatible client — Gemini native function calling primary, local MLX/Ollama tool-use fallback — and multi-symptom queries deliberately induce the cross-check tool.
-
-New surfaces follow the same discipline. A **PWA** (manifest + service worker, app-shell caching only, API paths excluded from cache) runs on a **device auth plane separated from user JWT**: one-time pairing code → hashed device token → short-lived opaque DB session header with instant revocation and rate limits; the matching path is a rule engine with no real-time LLM, and payloads carry derived `avoid` / `caution` classes only. User-shareable profiles are **consent-gated, rotatable, revocable tokens** served over unauthenticated public endpoints (revoked → 404), with bilingual notes and no raw identifiers in the payload. Community Q&A ingestion (search-API scoped to question text + timestamp) feeds classification, seasonality trends and RAG-grounded answer drafts into a **human-in-the-loop review UI** — unanswerable questions become new collection triggers, closing the corpus flywheel.
-
-> **Engine lineage** — SkillRadar was built by **recombining proven parts of the fleet**: StandUp's ingestion + local-LLM digest cascade and HopenVision's full-stack web/auth architecture. Both parent services are on hold as products; their engines live on. DocPipeline reuses the document-RAG kernel first proven in the Gemini pipeline repo, now local-first. The same thesis was stress-tested in reverse on NewsletterPlatform: the TechBriefing tenant pivoted its entire collection domain (Java/React ecosystem → AI/LLM ecosystem — model repos, research-lab feeds, AI CVE keywords) through **configuration alone, zero core changes**. Services may pause — capabilities compound.
-
-#### 📰 NewsletterPlatform — *Shared delivery, hardened by real incidents*
-
-The delivery layer that productizes vertical outputs into email channels. Multi-tenant on a shared core with a `BaseTenant` abstraction and API-driven collection (no cross-tenant DB access). Hardening came from production incidents, not speculation: stale-cache send guard with an admin-only alert mode, SQL-layer article dedup, multi-slot sends off a single collection cache, subscription-abuse defenses (Turnstile · rate limits · honeypot · bot-pattern detection), stateless signed admin sessions, rate-limited token endpoints, proxy-aware client-IP resolution, and origin-enforced CSRF on admin writes.
-
-> 🎯 **Operator sees** → stale-cache alerts, per-slot statistics, abuse telemetry. **Decides** → which tenant to onboard next.
-
----
-
-### Pillar ③ — Local-First AI Economics
-
-#### Dual-Engine — Claude + Local LLM
-
-Auto-Tobe-Agent's two engines map to task complexity, with automatic fallback.
-
-| | Engine A — Claude | Engine B — Local LLM |
-|---|---|---|
-| **Engine** | Claude Code CLI | Ollama ReAct loop (qwen2.5-coder) |
-| **Strength** | Complex multi-layer fixes · long context | Zero-cost · offline · fast for routine fixes |
-| **Fallback** | — | Auto-fallback to Claude on failure |
-
-#### Local Model Pool — deliberate, measured swaps
-
-The resident local model is **Gemma 4 12B on MLX** (a larger on-demand variant is kept for heavy jobs), alongside qwen2.5-coder on Ollama. The pool has been swapped across generations — Qwen 2.5 → EXAONE 3.5 → Gemma 4 — each time for documented reasons (license terms, multilingual quality, ecosystem), and the latest summarization-consumer swap (small llama → Gemma 4) was **gated by an LLMOps label-match eval** before rollout. Because every consumer speaks an OpenAI-compatible interface, a model swap is an environment-variable change, not a redeploy. Operational lessons are written down as standards: Gemma 4 is a *thinking* model, so short structured outputs must disable reasoning (`reasoning_effort: "none"`) or the budget is consumed before any content is emitted; and context-length caps apply to the GGUF runner only — MLX runners load the model's native context, so memory must be planned accordingly.
-
-#### Document RAG — Free vs Local-First Production
-
-The same RAG pipeline (ingestion → chunking → embedding → vector DB → hybrid search → LLM synthesis) runs on two stacks, selectable per use case.
-
-| | **Free Tier — Gemini** | **Local-First Production — DocPipeline** |
-|---|---|---|
-| **Repo** | [Google-Gemini-Ai-PipeLine](https://github.com/bluevlad/Google-Gemini-Ai-PipeLine) | DocumetsToAiPipeLine *(private)* |
-| **Embedding** | Gemini `text-embedding-004` | local `bge-m3`-family on Apple MPS (OpenAI pluggable) |
-| **LLM** | Gemini 2.x Flash | Gemma 4 12B on MLX (cloud switch = config flag) |
-| **Vector DB** | ChromaDB | ChromaDB (dev) → pgvector (prod, dedicated container) |
-| **Input** | text documents | PDF · scanned images (PaddleOCR + Tesseract) · HWP / HWPX |
-| **When to Pick** | Fast validation · offline · small | Korean office documents · private corpora · zero per-token cost |
+> 🎯 **Shared principle** → verification output is never a dead end. Golden answers retrain, gap tallies re-trigger collection, gate results pick the next model — the bottom row feeds the second.
 
 ---
 
 ### Service Fleet Topology — 5 Layers
 
-> 🎯 **What the pillars run on** — the active fleet behind `*.unmong.com`, all containerized on a single operations host.
+> 🎯 **What the four lenses run on** — the active fleet behind `*.unmong.com`, all containerized on a single operations host.
 
 <table align="center">
 <tr><th colspan="4" align="left">Layer 1 — User-Facing AI Verticals</th></tr>
 <tr>
-<td align="center" colspan="2">🧬 <b>AllergyInsight</b><br/><sub>allergyinsight.unmong.com<br/>B2C anonymous medical-info portal<br/>tool-calling agent · RAG chatbot · daily briefing · PWA</sub></td>
-<td align="center">🎯 <b>SkillRadar</b><br/><sub>skillradar.unmong.com<br/>AI-learning curation for reskilling<br/>daily digest · web + email</sub></td>
+<td align="center" colspan="2">🧬 <b>AllergyInsight</b><br/><sub>allergyinsight.unmong.com<br/>B2C anonymous medical-info portal<br/>tool-calling agent · RAG chatbot · daily briefing · PWA · kiosk</sub></td>
+<td align="center">🎯 <b>SkillRadar</b><br/><sub>skillradar.unmong.com<br/>AI-learning curation + blended learning<br/>daily digest · daily lesson · AI tutor</sub></td>
 <td align="center">🗂️ <b>DocPipeline</b><br/><sub>docpipeline.unmong.com<br/>document RAG + analysis requests<br/>local LLM · OCR · HWP · pgvector</sub></td>
 </tr>
 
@@ -231,7 +202,7 @@ The same RAG pipeline (ingestion → chunking → embedding → vector DB → hy
 <tr><th colspan="4" align="left">Layer 5 — AI Foundation</th></tr>
 <tr>
 <td align="center">🧠 <b>Claude API</b><br/><sub>complex multi-layer fixes<br/>long-context work</sub></td>
-<td align="center">💻 <b>Ollama + MLX (Local)</b><br/><sub>Gemma 4 12B resident<br/>qwen2.5-coder · zero-cost</sub></td>
+<td align="center">💻 <b>Ollama + MLX (Local)</b><br/><sub>Gemma 4 resident<br/>qwen2.5-coder · zero-cost</sub></td>
 <td align="center">🔍 <b>Gemini</b><br/><sub>2.5 Flash<br/>free-tier RAG · function calling</sub></td>
 <td align="center">🗂️ <b>ChromaDB / pgvector</b><br/><sub>paper corpus index<br/>+ vertical & document corpora</sub></td>
 </tr>
@@ -241,22 +212,35 @@ The same RAG pipeline (ingestion → chunking → embedding → vector DB → hy
 
 > 📐 **Live interactive view** → [unmong.com/architecture.html](https://www.unmong.com/architecture.html) — full layered flow with hyperlinks to each service. The table above is the README snapshot; **unmong.com is canonical**.
 
+#### Document RAG — Free vs Local-First Production
+
+The same RAG pipeline (ingestion → chunking → embedding → vector DB → hybrid search → LLM synthesis) runs on two stacks, selectable per use case.
+
+| | **Free Tier — Gemini** | **Local-First Production — DocPipeline** |
+|---|---|---|
+| **Repo** | [Google-Gemini-Ai-PipeLine](https://github.com/bluevlad/Google-Gemini-Ai-PipeLine) | DocumetsToAiPipeLine *(private)* |
+| **Embedding** | Gemini `text-embedding-004` | local `bge-m3`-family on Apple MPS (OpenAI pluggable) |
+| **LLM** | Gemini 2.x Flash | Gemma 4 on MLX (cloud switch = config flag) |
+| **Vector DB** | ChromaDB | ChromaDB (dev) → pgvector (prod, dedicated container) |
+| **Input** | text documents | PDF · scanned images (PaddleOCR + Tesseract) · HWP / HWPX |
+| **When to Pick** | Fast validation · offline · small | Korean office documents · private corpora · zero per-token cost |
+
 ---
 
 ### Selected Projects
 
-> Detailed STAR+ sheets live under `portfolio/projects/` in [Ai-Legacy-bluevlad](https://github.com/bluevlad/Ai-Legacy-bluevlad). The table below is the architecture map.
+> The table below is the architecture map; detailed STAR+ project sheets are kept in a private operations repository.
 
 | Project | Stack | Description |
 |---------|-------|-------------|
 | [Auto-Tobe-Agent](https://github.com/bluevlad/Auto-Tobe-Agent) | TypeScript, Claude Code CLI, Ollama | Dual-engine autonomous agent — monitor, repair, deploy |
-| AllergyInsight <sub>*(private)*</sub> | FastAPI, React multi-app + PWA, ChromaDB, PostgreSQL, Gemini + Gemma 4 | Medical vertical #1 — anonymous portal · tool-calling drug agent with response validator · RAG chatbot · daily clinical briefing · device-session auth plane · DomainPack framework |
-| [SkillRadar](https://github.com/bluevlad/SkillRadar) | FastAPI, React, PostgreSQL + pgvector | AI-learning vertical #2 — daily curation digest for reskilling, built on inherited fleet engines · hardened shared-framework ingestion |
+| AllergyInsight <sub>*(private)*</sub> | FastAPI, React multi-app + PWA, ChromaDB, PostgreSQL, Gemini + Gemma 4 | Medical vertical #1 — anonymous portal · tool-calling drug agent with response validator · RAG chatbot · daily clinical briefing · device-session auth plane · reviewer desk + golden set · DomainPack framework |
+| SkillRadar <sub>*(private)*</sub> | FastAPI, React, PostgreSQL + pgvector, Gemma 4 (MLX) | AI-learning vertical #2 — daily curation digest plus blended learning (daily lesson · streaming AI tutor · offline cohorts) · hardened shared-framework ingestion · judge harness |
 | DocPipeline <sub>*(private)*</sub> | FastAPI, SQLAlchemy + Alembic, pgvector, Gemma 4 (MLX), PaddleOCR + Tesseract | Document vertical #3 — local-first document RAG with OCR and Korean office-format parsing · queued analysis worker · S2S parse API |
+| [NewsLetterPlatform](https://github.com/bluevlad/NewsLetterPlatform) | Python, multi-tenant core | Shared delivery layer — `BaseTenant` abstraction · config-only domain pivots · upstream-API tenants · incident-hardened send guards |
 | [InfraWatcher](https://github.com/bluevlad/InfraWatcher) | FastAPI, React, WebSocket | Real-time Docker container observability + control |
 | [QA-Dashboard](https://github.com/bluevlad/QA-Dashboard) | FastAPI, React, PostgreSQL | Fix-result aggregator — agent + developer fixes in one prevention dataset |
 | [LLMOps](https://github.com/bluevlad/LLMOps) | FastAPI, React, PostgreSQL, Google OAuth | Local-LLM usage SSoT — fire-and-forget SDK · model-inventory pollers (Ollama + MLX) · Eval Profile with YAML-declared gates |
-| [NewsLetterPlatform](https://github.com/bluevlad/NewsLetterPlatform) | Python, multi-tenant core | Shared delivery layer — `BaseTenant` abstraction · config-only domain pivots · incident-hardened send guards |
 | [LogAnalyzer](https://github.com/bluevlad/LogAnalyzer) | FastAPI, React, PostgreSQL | Docker log analysis — error-pattern source for the ops loop |
 | [StandUp](https://github.com/bluevlad/StandUp) <sub>⏸️</sub> | FastAPI, PostgreSQL + pgvector, Ollama | Ops-insight synthesis — 3-stage local LLM cascade + self-referencing RAG · engine inherited by SkillRadar |
 | [HopenVision](https://github.com/bluevlad/hopenvision) <sub>⏸️</sub> | Spring Boot 3.2, JPA, React 19, PostgreSQL | Learning-operations platform — commerce / LMS / exam scoring · web-auth architecture inherited by SkillRadar |
