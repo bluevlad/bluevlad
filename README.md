@@ -181,22 +181,22 @@ Above all four columns sits **LLMOps**: every local-LLM consumer reports each ru
 
 <tr><th colspan="4" align="left">Layer 2 — Shared Platform Services</th></tr>
 <tr>
-<td align="center" colspan="2">📰 <b>NewsletterPlatform</b><br/><sub>newsletter.unmong.com<br/>multi-tenant collection + delivery core<br/>AI/LLM briefing tenant · incident-hardened send guards</sub></td>
-<td align="center" colspan="2">📊 <b>QA Dashboard</b><br/><sub>qaagent.unmong.com<br/>fix-result aggregator<br/>prevention-model dataset</sub></td>
+<td align="center" colspan="2">📰 <b><a href="https://github.com/bluevlad/NewsLetterPlatform">NewsletterPlatform</a></b><br/><sub>newsletter.unmong.com<br/>multi-tenant collection + delivery core<br/>AI/LLM briefing tenant · incident-hardened send guards</sub></td>
+<td align="center" colspan="2">📊 <b><a href="https://github.com/bluevlad/QA-Dashboard">QA Dashboard</a></b><br/><sub>qaagent.unmong.com<br/>fix-result aggregator<br/>prevention-model dataset</sub></td>
 </tr>
 
 <tr><th colspan="4" align="left">Layer 3 — Operations & Gateway</th></tr>
 <tr>
-<td align="center">📡 <b>InfraWatcher</b><br/><sub>infrawatcher.unmong.com<br/>real-time Docker telemetry<br/>+ container actions</sub></td>
-<td align="center">🪵 <b>LogAnalyzer</b><br/><sub>loganalyzer.unmong.com<br/>error-pattern source<br/>for the ops loop</sub></td>
-<td align="center">📈 <b>LLMOps</b><br/><sub>llmops.unmong.com<br/>local-LLM usage SSoT<br/>fire-and-forget ingest · eval gates</sub></td>
+<td align="center">📡 <b><a href="https://github.com/bluevlad/InfraWatcher">InfraWatcher</a></b><br/><sub>infrawatcher.unmong.com<br/>real-time Docker telemetry<br/>+ container actions</sub></td>
+<td align="center">🪵 <b><a href="https://github.com/bluevlad/LogAnalyzer">LogAnalyzer</a></b><br/><sub>loganalyzer.unmong.com<br/>error-pattern source<br/>for the ops loop</sub></td>
+<td align="center">📈 <b><a href="https://github.com/bluevlad/LLMOps">LLMOps</a></b><br/><sub>llmops.unmong.com<br/>local-LLM usage SSoT<br/>fire-and-forget ingest · eval gates</sub></td>
 <td align="center">🔐 <b>Nginx Gateway</b><br/><sub>www.unmong.com<br/>Let's Encrypt wildcard SSL<br/>multi-subdomain + sub-path routing<br/>+ Docker / launchd schedules</sub></td>
 </tr>
 
 <tr><th colspan="4" align="left">Layer 4 — Autonomous Agents</th></tr>
 <tr>
 <td align="center" colspan="2">🔍 <b>QA-Agent</b> <i>(Inspector)</i><br/><sub>Playwright E2E/API · multi-stage nightly<br/>origin-tagged · Git-verified Issues</sub></td>
-<td align="center" colspan="2">🤖 <b>Auto-Tobe-Agent</b> <i>(Builder)</i><br/><sub>dual-engine fix + to-be<br/>auto-PR + rolling deploy</sub></td>
+<td align="center" colspan="2">🤖 <b><a href="https://github.com/bluevlad/Auto-Tobe-Agent">Auto-Tobe-Agent</a></b> <i>(Builder)</i><br/><sub>dual-engine fix + to-be<br/>auto-PR + rolling deploy</sub></td>
 </tr>
 
 <tr><th colspan="4" align="left">Layer 5 — AI Foundation</th></tr>
@@ -208,7 +208,7 @@ Above all four columns sits **LLMOps**: every local-LLM consumer reports each ru
 </tr>
 </table>
 
-<sub>⏸️ **On hold** — HopenVision · StandUp (engines inherited by SkillRadar) · CompanyAnalyzer · Academy · OpsConsole · ImageInsight · ImagesToAiPipeLine &nbsp;|&nbsp; 🗄️ **Archived** — EduFit · medium-digest-agent</sub>
+<sub>⏸️ **On hold** — [HopenVision](https://github.com/bluevlad/hopenvision) · [StandUp](https://github.com/bluevlad/StandUp) (engines inherited by SkillRadar) · [CompanyAnalyzer](https://github.com/bluevlad/CompanyAnalyzer) · Academy · [OpsConsole](https://github.com/bluevlad/OpsConsole) · ImageInsight · ImagesToAiPipeLine &nbsp;|&nbsp; 🗄️ **Archived** — EduFit · medium-digest-agent &nbsp;|&nbsp; 🔒 private — AllergyInsight · SkillRadar · DocPipeline · QA-Agent</sub>
 
 > 📐 **Live interactive view** → [unmong.com/architecture.html](https://www.unmong.com/architecture.html) — full layered flow with hyperlinks to each service. The table above is the README snapshot; **unmong.com is canonical**.
 
@@ -227,23 +227,64 @@ The same RAG pipeline (ingestion → chunking → embedding → vector DB → hy
 
 ---
 
-### Selected Projects
+### AllergyInsight Pipeline Control Model
 
-> The table below is the architecture map; detailed STAR+ project sheets are kept in a private operations repository.
+> 🎯 The medical vertical's pipeline as its **operator sees it** — four lanes stacked top-down, the bottom lane looping back into the top. The same map runs twice: as an API-free simulated demo on the public site ([`/insight?view=ops`](https://allergyinsight.unmong.com/insight?view=ops)), and as the admin console on real scheduler data, where the operator polls job health, replays last night on a virtual clock, opens any node's run history and triggers a job by hand.
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [Auto-Tobe-Agent](https://github.com/bluevlad/Auto-Tobe-Agent) | TypeScript, Claude Code CLI, Ollama | Dual-engine autonomous agent — monitor, repair, deploy |
-| AllergyInsight <sub>*(private)*</sub> | FastAPI, React multi-app + PWA, ChromaDB, PostgreSQL, Gemini + Gemma 4 | Medical vertical #1 — anonymous portal · tool-calling drug agent with response validator · RAG chatbot · daily clinical briefing · device-session auth plane · reviewer desk + golden set · DomainPack framework |
-| SkillRadar <sub>*(private)*</sub> | FastAPI, React, PostgreSQL + pgvector, Gemma 4 (MLX) | AI-learning vertical #2 — daily curation digest plus blended learning (daily lesson · streaming AI tutor · offline cohorts) · hardened shared-framework ingestion · judge harness |
-| DocPipeline <sub>*(private)*</sub> | FastAPI, SQLAlchemy + Alembic, pgvector, Gemma 4 (MLX), PaddleOCR + Tesseract | Document vertical #3 — local-first document RAG with OCR and Korean office-format parsing · queued analysis worker · S2S parse API |
-| [NewsLetterPlatform](https://github.com/bluevlad/NewsLetterPlatform) | Python, multi-tenant core | Shared delivery layer — `BaseTenant` abstraction · config-only domain pivots · upstream-API tenants · incident-hardened send guards |
-| [InfraWatcher](https://github.com/bluevlad/InfraWatcher) | FastAPI, React, WebSocket | Real-time Docker container observability + control |
-| [QA-Dashboard](https://github.com/bluevlad/QA-Dashboard) | FastAPI, React, PostgreSQL | Fix-result aggregator — agent + developer fixes in one prevention dataset |
-| [LLMOps](https://github.com/bluevlad/LLMOps) | FastAPI, React, PostgreSQL, Google OAuth | Local-LLM usage SSoT — fire-and-forget SDK · model-inventory pollers (Ollama + MLX) · Eval Profile with YAML-declared gates |
-| [LogAnalyzer](https://github.com/bluevlad/LogAnalyzer) | FastAPI, React, PostgreSQL | Docker log analysis — error-pattern source for the ops loop |
-| [StandUp](https://github.com/bluevlad/StandUp) <sub>⏸️</sub> | FastAPI, PostgreSQL + pgvector, Ollama | Ops-insight synthesis — 3-stage local LLM cascade + self-referencing RAG · engine inherited by SkillRadar |
-| [HopenVision](https://github.com/bluevlad/hopenvision) <sub>⏸️</sub> | Spring Boot 3.2, JPA, React 19, PostgreSQL | Learning-operations platform — commerce / LMS / exam scoring · web-auth architecture inherited by SkillRadar |
-| [CompanyAnalyzer](https://github.com/bluevlad/CompanyAnalyzer) <sub>⏸️</sub> | FastAPI, React, PostgreSQL, Ollama | Website-driven company strengths / improvement analysis on local LLM |
-| [OpsConsole](https://github.com/bluevlad/OpsConsole) <sub>⏸️</sub> | FastAPI, React, PostgreSQL | Internal developer portal — section catalog · owners · change requests (foundation phase) |
-| ImagesToAiPipeLine <sub>*(private)* ⏸️</sub> | FastAPI, rembg, OWL-ViT v2, React + Vite | Local vision pipeline — BG-removal crop + text & image-guided detection |
+<table align="center">
+<tr><th colspan="6" align="center">🛰️ Control Board</th></tr>
+<tr>
+<td align="center" colspan="2"><b>Mode</b><br/><sub>Live monitoring<br/>Last-night replay (virtual clock)</sub></td>
+<td align="center" colspan="2"><b>Job badges</b><br/><sub>ok · running · waiting · failed · live<br/>each batch node stamped with its last run</sub></td>
+<td align="center" colspan="2"><b>KPI tiles · operator actions</b><br/><sub>new papers today · indexed chunks · review queue · coverage gaps<br/>node history · manual trigger · scheduler log</sub></td>
+</tr>
+<tr><th colspan="6" align="center"><sub>legend — 🌐 collect &nbsp;·&nbsp; ⚙️ refine / rule &nbsp;·&nbsp; ✨ LLM call &nbsp;·&nbsp; 🧭 vector / RAG &nbsp;·&nbsp; 👤 human / output</sub></th></tr>
+
+<tr><th colspan="6" align="left">Lane ① — Collect <sub>(late-night batch)</sub></th></tr>
+<tr>
+<td align="center">🌐 <b>Academic sources</b><br/><sub>PubMed · Semantic Scholar · Europe PMC<br/>OpenAlex · preprints · CORE</sub></td>
+<td align="center">⚙️ <b>Parallel search &amp; merge</b><br/><sub>allergen-rotation queries<br/>fan-in from every source</sub></td>
+<td align="center">⚙️ <b>Dedup</b><br/><sub>DOI ➜ PMID ➜ S2 ➜ title<br/>staged identity matching</sub></td>
+<td align="center">⚙️ <b>Allergen tagging</b><br/><sub>paper ↔ allergen links<br/>whitelist-driven</sub></td>
+<td align="center" colspan="2">🗄️ <b>PostgreSQL</b><br/><sub>canonical paper store<br/>live · nightly delta</sub></td>
+</tr>
+<tr><th colspan="6" align="center">⬇ &nbsp; stored papers are enriched before they are searchable &nbsp; ⬇</th></tr>
+
+<tr><th colspan="6" align="left">Lane ② — Enrich <sub>(pre-dawn batch)</sub></th></tr>
+<tr>
+<td align="center">✨ <b>Clinical implication</b><br/><sub>Gemini · short Korean summary<br/>daily-quota-aware backfill</sub></td>
+<td align="center">✨ <b>Korean translation</b><br/><sub>local LLM · title / abstract<br/>backlog-driven</sub></td>
+<td align="center">⚙️ <b>Chunking</b><br/><sub>fixed window + overlap<br/>only un-indexed papers</sub></td>
+<td align="center">🧭 <b>ChromaDB</b><br/><sub>paper index · cosine<br/>live</sub></td>
+<td align="center" colspan="2">🌐 <b>Full-text enrichment</b><br/><sub>CORE · Unpaywall PDFs<br/>⇐ merged into the index</sub></td>
+</tr>
+<tr><th colspan="6" align="center">⬇ &nbsp; the index serves questions around the clock &nbsp; ⬇</th></tr>
+
+<tr><th colspan="6" align="left">Lane ③ — Serve <sub>(always on)</sub></th></tr>
+<tr>
+<td align="center">💬 <b>User question</b><br/><sub>consult API<br/>emergency-signal check first</sub></td>
+<td align="center">🧭 <b>RAG search</b><br/><sub>similarity floor<br/>reads the ChromaDB index</sub></td>
+<td align="center" colspan="2">✨ <b>Guarded generation</b><br/><sub>tool-calling agent · response validator<br/>bounded regeneration</sub></td>
+<td align="center" colspan="2">👤 <b>Answer + sources</b><br/><sub>citations · confidence<br/>medical disclaimer</sub></td>
+</tr>
+<tr><th colspan="6" align="center">⬇ &nbsp; real questions from outside the service decide what to collect next &nbsp; ⬇</th></tr>
+
+<tr><th colspan="6" align="left">Lane ④ — Q&amp;A Flywheel <sub>(morning batch)</sub></th></tr>
+<tr>
+<td align="center">🌐 <b>Community Q&amp;A collect</b><br/><sub>search-API scoped<br/>question text + timestamp only</sub></td>
+<td align="center">⚙️ <b>Rule classification</b><br/><sub>allergen · question type<br/>no LLM</sub></td>
+<td align="center">🧭 <b>Coverage probe</b> <i>(gate)</i><br/><sub>evidence-sufficiency check<br/>against the paper index</sub></td>
+<td align="center">✨ <b>AI draft</b><br/><sub>RAG citations + disclaimer<br/>queued for review</sub></td>
+<td align="center">👤 <b>Reviewer desk</b><br/><sub>approve · hold · retract<br/>audited</sub></td>
+<td align="center">👤 <b>Publish · Golden set</b><br/><sub>published answers<br/>SFT / DPO samples ➜ fine-tuning</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><sub>└ below the gate</sub></td>
+<td align="center">⏸ <b>Abstain</b><br/><sub>insufficient evidence<br/>LLM is not called</sub></td>
+<td align="center">⚙️ <b>Gap tally</b><br/><sub>abstain distribution<br/>per allergen</sub></td>
+<td align="center" colspan="2">⟲ <b>Targeted reinforcement</b><br/><sub>gap-allergen PubMed queries<br/>scheduled for the next Lane ① run</sub></td>
+</tr>
+<tr><td colspan="6" align="center">↺ &nbsp;<b>back to Lane ①</b> — every unanswerable question becomes a collection query; the flywheel turns without anyone typing a search</td></tr>
+</table>
+
+> 🎯 **Operator sees** → which job ran, when, and what it produced; where last night stalled; how many drafts wait for review; which allergens the corpus cannot yet answer. **Decides** → re-run a node, approve a draft, promote a gap query. The public demo simulates all of this without touching the API; the admin console attaches the same engine to real data.
