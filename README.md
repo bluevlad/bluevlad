@@ -245,7 +245,7 @@ The same RAG pipeline (ingestion → chunking → embedding → vector DB → hy
 
 ### Selected Projects
 
-> Detailed STAR+ sheets live under `portfolio/projects/` in [Claude-Opus-bluevlad](https://github.com/bluevlad/Claude-Opus-bluevlad). The table below is the architecture map.
+> Detailed STAR+ sheets live under `portfolio/projects/` in [Ai-Legacy-bluevlad](https://github.com/bluevlad/Ai-Legacy-bluevlad). The table below is the architecture map.
 
 | Project | Stack | Description |
 |---------|-------|-------------|
