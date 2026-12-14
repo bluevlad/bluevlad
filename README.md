@@ -195,8 +195,8 @@ The run side already works this way: content-loop batches run on resident local 
 <td align="center">🔐 <b>Nginx Gateway</b><br/><sub>wildcard SSL<br/>multi-subdomain + sub-path routing</sub></td>
 </tr>
 <tr>
-<td align="center">🧠 <b>Claude API</b><br/><sub>complex multi-layer fixes<br/>long-context work</sub></td>
-<td align="center">💻 <b>Ollama + MLX (Local)</b><br/><sub>Gemma 4 resident<br/>qwen2.5-coder · zero-cost</sub></td>
+<td align="center">🧠 <b>Claude (tiered)</b><br/><sub>Haiku · Sonnet · Opus / Fable<br/>escalation ladder for agents</sub></td>
+<td align="center">💻 <b>Ollama + MLX (Local)</b><br/><sub>Gemma 4 resident<br/>EXAONE 3.5 · zero-cost batches</sub></td>
 <td align="center">🗄️ <b>ChromaDB / pgvector</b><br/><sub>paper index<br/>+ platform corpora</sub></td>
 </tr>
 </table>
