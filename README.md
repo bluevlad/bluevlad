@@ -150,6 +150,31 @@ The ingestion engine behind these is abstracted into **DomainPack YAML + Source 
 
 ---
 
+### ⚖️ Right-Sized Intelligence — the smallest model that passes the gate
+
+*The frontier model is an escalation target, not a default.*
+
+The run side already works this way: content-loop batches run on resident local models, and deterministic rules handle everything that does not need a model at all. The build side does not yet — the builder agent and day-to-day development still send every task, including lookups and routine edits, to the most capable model. The plan is to put both sides on the same ladder.
+
+| Tier | Runs on | Work it owns | Status |
+|------|---------|--------------|--------|
+| **T0 · Rules** | code, no model | emergency-signal check · kiosk matching · citation and banned-phrase validation · abstain gate | in place |
+| **T1 · Local** | Gemma 4 (MLX) · EXAONE 3.5 · local embeddings | summarize · tag · translate · compose digests · LLM-as-judge | in place |
+| **T2 · Light** | Claude Haiku | issue triage · failure classification · log summaries · exploration sub-agents | planned |
+| **T3 · Standard** | Claude Sonnet | QA deep analysis · weekly reports · routine fixes bounded by a fix skill | analysis in place · fixes planned |
+| **T4 · Frontier** | Claude Opus / Fable | multi-layer design · escalated failures · security-sensitive changes | default today → escalation-only |
+
+**How a task moves between tiers**
+
+- **Escalate on evidence.** A task starts at the lowest tier whose eval profile it passes. A failed attempt, multi-layer scope or a security-sensitive path promotes it one tier — the reason is recorded with the fix.
+- **Context is the cost.** In agent sessions most tokens are re-read context, not generated output. Exploration and lookups move to lightweight sub-agents so the main context stays small.
+- **Same gate, both directions.** Moving a route *down* a tier is a model swap like any other — it passes the same Eval Profile or it does not ship. The metric is cost per completed task, not cost per request.
+- **Effort before cascade.** Lowering reasoning effort on one model is measured before a route is split across models, because prompt caches do not carry across models.
+
+> 🎯 **Shared principle** → capability is spent where it changes the outcome. Everything else runs local, light, or without a model.
+
+---
+
 ### 🩺 Verification &amp; Measurement
 
 *Automation is trusted only because something checks it.*
