@@ -209,6 +209,10 @@ The run side already works this way: content-loop batches run on resident local 
 
 ### 🧭 Roadmap
 
+- **Tier the inspector** — make the analysis model configurable; send failure classification and summaries to the light tier, keep deep analysis on the standard tier, and move nightly work to batch processing.
+- **Tier the builder** — choose the fix model from the repo's fix skill and issue priority, promote on failure, and record engine, model and token use alongside each fix.
+- **Shrink development context** — delegate exploration to light sub-agents and keep frontier sessions for design and escalations.
+- **Meter remote models like local ones** — extend the LLMOps inventory and eval gates to hosted models so a tier change is measured as cost per completed task.
 - **Reconnect a trend source to the tech-adoption channel** — the channel contract is in place, but its original inbound source is retired; the next source is to be attached to the same label contract.
 - **Graduate platforms from monitor-only to gated auto-fix** — one platform at a time, behind the opt-in label.
 - **Semantic near-duplicate detection** in the shared ingestion library, beyond exact and natural-key matching.
