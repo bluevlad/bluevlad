@@ -58,7 +58,7 @@
 <tr><th colspan="6" align="center">Platform Loop — inspect ➜ repair ➜ adopt ➜ measure</th></tr>
 <tr>
 <td align="center" colspan="3">🔍 <b>Autonomous-QA-Agent</b> <i>(Inspector)</i><br/><sub>nightly Playwright E2E / API / security runs<br/>origin-tagged findings with evidence<br/>never edits code</sub></td>
-<td align="center" colspan="3">🤖 <b><a href="https://github.com/bluevlad/Auto-Tobe-Agent">Auto-Tobe-Agent</a></b> <i>(Builder)</i><br/><sub>dual-engine fix: Claude Code + local Ollama<br/>PR with rationale · build, deploy, rollback<br/>never decides what is a defect</sub></td>
+<td align="center" colspan="3">🤖 <b><a href="https://github.com/bluevlad/Auto-Tobe-Agent">Auto-Tobe-Agent</a></b> <i>(Builder)</i><br/><sub>repo-owned fix skills · Claude Code engine<br/>PR with rationale · build, deploy, rollback<br/>never decides what is a defect</sub></td>
 </tr>
 <tr><td colspan="6" align="center">↺ &nbsp;<b>every recorded fix becomes prevention data</b> — and every unanswerable question becomes the next collection query</td></tr>
 </table>
@@ -133,7 +133,7 @@ The ingestion engine behind these is abstracted into **DomainPack YAML + Source 
 
 **Autonomous-QA-Agent (Inspector).** A scheduled multi-phase pipeline runs Playwright E2E, API and security checks against the platforms, classifies each finding by origin with an evidence schema, and reports to Slack and the QA Dashboard. Domain-specific standards extend it beyond generic testing — for example a RAG-quality rubric with a golden set for the medical platform.
 
-**Auto-Tobe-Agent (Builder).** Fixes run on two engines: Claude Code CLI for complex multi-layer work and an Ollama ReAct loop (qwen2.5-coder) for routine fixes at zero cost, with automatic fallback to Claude on failure. The fix rules are not hard-coded in the agent — each target repository ships its own **fix skill** that states what may be touched and what is off-limits (secrets, security modules, existing migrations). Every fix produces a report whose compliance footer is parsed on push and registered in the same dataset as developer fixes.
+**Auto-Tobe-Agent (Builder).** Fixes run on a headless Claude Code engine with a per-run tool allowlist and timeout policy. Today every fix inherits the engine's default model; routing routine fixes to a lighter tier — and promoting only failures and multi-layer work — is the next step (see *Right-Sized Intelligence*). The fix rules are not hard-coded in the agent — each target repository ships its own **fix skill** that states what may be touched and what is off-limits (secrets, security modules, existing migrations). Every fix produces a report whose compliance footer is parsed on push and registered in the same dataset as developer fixes.
 
 **Two inbound channels, routed by label.** Besides defects, the builder accepts **technology-adoption** proposals. The two are deliberately treated differently:
 
