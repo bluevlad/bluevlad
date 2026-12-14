@@ -1,8 +1,8 @@
-## Fresh Information, Fresh Platforms — an Agent-Augmented Content Fleet
+## AI-Driven Autonomous Dev & Ops — a Content Fleet That Builds, Runs and Measures Itself
 
-> Three content platforms keep **information** current; two autonomous agents keep the **platforms themselves** current. A user service (**AllergyInsight**), a learning platform (**SkillRadar**) and a multi-tenant editorial layer (**NewsletterPlatform**) share one content loop — collect → refine → serve / teach → curate → feed back. Around them, an inspector (**Autonomous-QA-Agent**) and a builder (**Auto-Tobe-Agent**) run a second loop — inspect → repair → adopt → measure. Both loops solve the same problem at different levels: nothing stays fresh by hand.
+> Three content platforms keep **information** current; two autonomous agents keep the **platforms themselves** current. A user service (**AllergyInsight**), a learning platform (**SkillRadar**) and a multi-tenant editorial layer (**NewsletterPlatform**) share one content loop — collect → refine → serve / teach → curate → feed back. That is the **Ops** side: what the fleet runs every day. Around them, an inspector (**Autonomous-QA-Agent**) and a builder (**Auto-Tobe-Agent**) run a second loop — inspect → repair → adopt → measure. That is the **Dev** side: how the fleet changes. A third axis cuts across both — **right-sized intelligence**: every task goes to the smallest model that passes its gate, and the frontier model is an escalation target, not a default.
 
-<sub>Two loops · three platforms + two agents · service-to-service supply contracts · human-gated autonomy · local-first LLM strategy · measured AI</sub>
+<sub>Two loops · three platforms + two agents · service-to-service supply contracts · human-gated autonomy · local-first, tiered model routing · measured AI</sub>
 
 **AI/ML**&ensp;
 ![Claude API](https://img.shields.io/badge/Claude_API-191919?style=flat&logo=anthropic&logoColor=white)
